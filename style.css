@@ -1,0 +1,391 @@
+.page{
+	min-width:1100px ;
+	max-width:1600px ;
+	height:5000px ;
+	font-family: 'Helvetica Neue', 'Arial', sans-serif;
+	margin: auto;
+}
+.header{
+	width: 100%;
+	height: 756px;
+
+	position:relative ;/*коток*/
+
+
+}
+.logo{
+
+	margin-left:64px ;
+	margin-top:30px ;
+}
+.title{
+
+	font-size:102px ;
+	font-weight:bold ;
+	line-height:96px ;
+	width:730px ;
+	position: absolute;
+	top:200px ;
+	left:64px ;
+
+}
+.subtitle{
+
+	font-size:18px ;
+	font-weight:normal ;
+	line-height:25px ;
+	width:388px ;
+	position:absolute ;
+	left:64px ;
+	bottom:30px ;
+}
+.link{
+	color: #2f80ed ;
+	text-decoration:none ;
+}
+.main-illustration{
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	z-index:5 ;
+}
+.square-pic{
+	background:#2f80ed ;
+	width:568px ;
+	height:568px ;
+	position:absolute ;/*коньки*/
+	right:0 ;
+	top:64px;
+	z-index: 4;
+}
+.description{
+	width:100% ;
+	margin-top:100px;
+}
+.two-columns{
+	width:80% ;
+	margin:auto ;/*блок по центру блока*/
+	display:flex ;
+	justify-content:space-between;
+}
+.left{
+ 	height:100% ;
+ 	width:175px ;
+}
+.link3{
+	color: #2f80ed ;
+	text-decoration:none ;
+	line-height:1.2 ;
+	font-size:18px ;
+	font-weight:normal ;
+}
+
+.right{
+	height:100% ;
+	width:784px ;
+}
+.bold{
+	font-weight:bold ;
+}
+.paragraph{
+	line-height:34px ;
+	font-size:24px ;
+	font-weight:normal ;
+	margin:0 ;
+	margin-bottom:30px ;
+}
+.paragraph:last-child{
+	margin-bottom:0 ;
+}
+/*.paragraph:hover{
+	color: red;
+	cursor:none ;
+}*/
+
+
+
+
+
+.digits{
+	width:100% ;
+	height:500px ;/*потом убрать*/
+	margin-top:100px;
+
+}
+.section-title{
+width:60% ;
+margin:auto ;
+text-align:center ;
+line-height:1.15 ;
+font-size:60px ;
+font-weight:bold ;
+}
+
+
+.section-subtitle{
+width:60% ;
+margin:auto ;
+margin-bottom:60px ;
+text-align:center ;
+line-height:34px ;
+font-size:24px ;
+font-weight:normal ;
+}
+.table{
+width: 1100px;
+margin:auto ;
+display:flex ;
+flex-wrap: wrap;
+justify-content:space-between;
+align-items:center ;
+}
+
+.card{
+width:250px ;
+	height:180px ;
+
+}
+
+
+
+.card-title{
+line-height:1.15;
+font-size:24px ;
+font-weight:bold ;
+margin:0 ;
+margin-bottom:20px ;
+}
+
+
+
+.card-text{
+line-height:1.2 ;
+font-size:18px ;
+font-weight:normal ;
+margin:0 ;
+margin-bottom:20px ;
+}
+
+
+
+
+
+.feynman{
+	width:100% ;
+	height:890px ;/*потом убрать*/
+	margin-top:100px;
+	position:relative ;/*коток*/
+}
+
+.title1{
+	font-size:120px ;
+	font-weight:bold ;
+	line-height:1.15 ;
+	width:730px ;
+	position: absolute;
+	top:0px ;
+	left: 400px;
+	z-index: 7;
+	text-align:center ;
+}
+
+.subtitle1{
+	font-size:36px ;
+	font-weight:normal ;
+	line-height:51px ;
+	width:500px ;/* width:730px ;*/
+	position: absolute;
+	top:405px ;
+	left: 550px;
+	z-index: 6;
+	text-align:center ;
+}
+
+.link1{
+	font-size:36px ;
+	font-weight:normal ;
+	line-height:51px ;
+	width:400px ;
+	color: #2f80ed ;
+	text-decoration:none ;
+	position:absolute ;/*коньки*/
+	top:50%;
+	right:48px ;
+	z-index: 8;
+	text-align:right ;
+}/*	right:0px ;
+	top:420px ;*/
+
+.feynman1{
+	position:absolute ;/*коньки*/
+	left: 0;
+	bottom: 0;
+	z-index: 5;
+}
+
+
+
+
+
+.kaufman{
+	width:100% ;
+	height:700px ;/*потом убрать*/
+position: relative;
+	justify-content:space-between;
+	background:#1f1f1f ;
+padding-bottom:90px ;
+overflow: hidden;
+}
+
+.section-title-dart{
+width:60% ;
+margin: auto;
+margin-top:90px ;
+margin-bottom:20px ;
+text-align:center ;
+line-height:1.15 ;
+font-size:60px ;
+font-weight:bold ;
+color: white;
+position:relative ;
+z-index: 11;
+
+}
+
+.section-subtitle-dart{
+width:60% ;
+margin:auto;
+text-align:center ;
+line-height:34px ;
+font-size:24px ;
+font-weight:normal ;
+color: white;
+position: relative;
+z-index: 11;
+}
+
+
+.table-dart{
+width: 1100px;
+margin:auto ;
+display:flex ;
+flex-wrap: wrap;
+justify-content:space-between;
+align-items:center ;
+position: ;
+z-index: 11;
+
+}
+
+.card-dart{
+width:200px ;
+height:150px ;
+margin-top:80px ;
+
+}
+
+.card-title-dart{
+line-height:1.15;
+font-size:24px ;
+font-weight:bold ;
+margin:0 ;
+margin-bottom:20px ;
+color: white;
+position:relative ;
+z-index: 11;
+}
+
+.card-text-dart{
+line-height:1.2 ;
+font-size:18px ;
+font-weight:normal ;
+margin:0 ;
+margin-bottom:20px ;
+color: white;
+position:relative ;
+z-index: 11;	
+}
+.triangle{
+	position:absolute ;/*коньки*/
+	right: -200px;
+	z-index: 10;
+	width:877px ;
+	height:877px ;
+}
+
+
+.footer{
+	width:98.4% ;
+	height:350px ;/*потом убрать*/
+	margin-top:100px;
+	margin: auto;
+	display:flex ;
+	justify-content:space-between;
+	background:#1f1f1f ;
+	padding:10px ;
+}
+
+.content-copyright{
+height:100% ;
+width:711px ;
+}
+.footer-logo{
+margin-bottom:250px ;
+}
+.footer-author{
+	color: white;
+}
+
+.content-info{
+height:100% ;
+width:150px ;
+}
+.column-heading{
+margin: 0;
+margin-bottom:20px ;
+font-size:18px ;
+font-weight:bold ;
+line-height:30px ;
+color: white;
+}
+.column-link{
+	font-size:18px ;
+font-weight:normal;
+line-height:30px ;
+	margin: 0;
+	color: white;
+display: flex;
+align-items: center;
+}
+
+.content-social{
+height:100% ;
+width:150px ;
+}
+.l1::before{
+	content:"";
+	height:16px ;
+	width:17px ;
+	background:url(f.svg) ;
+	background-size: cover;
+	display:block ;
+	margin-right:7px ;
+}
+.l2::before{
+	content:"";
+	height:16px ;
+	width:17px ;
+	background:url(v.svg) ;
+	background-size: cover;
+	display:block ;
+	margin-right:7px ;
+}
+.l3::before{
+	content:"";
+	height:16px ;
+	width:18px ;
+	background:url(i.svg) ;
+	background-size: cover;
+	display:block ;
+	margin-right:7px ;
+
